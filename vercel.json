@@ -1,11 +1,17 @@
 {
   "builds": [
     {
-      "src": "MyVercelSite.csproj",
-      "use": "@vercel/dotnet"
+      "src": "*.csproj",
+      "use": "@vercel/dotnet",
+      "config": {
+        "runtime": "dotnet8"
+      }
     }
   ],
   "routes": [
+    {
+      "handle": "filesystem"
+    },
     {
       "src": "/(.*)",
       "dest": "/"
