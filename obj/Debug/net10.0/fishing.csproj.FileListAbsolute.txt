@@ -124,3 +124,4 @@ M:\programming\fishing\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
 M:\programming\fishing\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
 M:\programming\fishing\obj\Debug\net10.0\fishing.csproj.AssemblyReference.cache
 M:\programming\fishing\obj\Debug\net10.0\fishing.csproj.Up2Date
+M:\programming\fishing\obj\Debug\net10.0\fishing.sourcelink.json
